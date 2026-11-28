@@ -4,15 +4,15 @@
     "url": "$SSH_GATEWAY_HOST",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "dnp-remote-access-gateway",
-    "status": "down",
+    "status": "up",
     "uptime": "98.86%",
-    "uptimeDay": "99.40%",
-    "uptimeWeek": "99.91%",
-    "uptimeMonth": "99.93%",
+    "uptimeDay": "98.94%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.92%",
     "uptimeYear": "99.45%",
     "time": 62,
-    "timeDay": 187,
-    "timeWeek": 203,
+    "timeDay": 194,
+    "timeWeek": 204,
     "timeMonth": 179,
     "timeYear": 68,
     "dailyMinutesDown": {
@@ -23,7 +23,7 @@
       "2026-09-30": 535,
       "2026-10-13": 3,
       "2026-11-06": 22,
-      "2026-11-28": 8
+      "2026-11-28": 15
     }
   },
   {
@@ -249,11 +249,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "douglas-research-odc",
     "status": "down",
-    "uptime": "99.22%",
-    "uptimeDay": "98.03%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.22%",
+    "uptime": "99.21%",
+    "uptimeDay": "97.49%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.21%",
     "time": 222,
     "timeDay": 260,
     "timeWeek": 248,
@@ -283,7 +283,7 @@
       "2026-05-21": 89,
       "2026-10-30": 10,
       "2026-11-06": 32,
-      "2026-11-28": 28
+      "2026-11-28": 36
     }
   },
   {
@@ -293,9 +293,9 @@
     "slug": "douglas-clinical-odc",
     "status": "down",
     "uptime": "99.20%",
-    "uptimeDay": "98.05%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.86%",
+    "uptimeDay": "97.51%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.84%",
     "uptimeYear": "99.20%",
     "time": 132,
     "timeDay": 211,
@@ -329,7 +329,7 @@
       "2026-05-21": 89,
       "2026-10-30": 9,
       "2026-11-06": 25,
-      "2026-11-28": 28
+      "2026-11-28": 36
     }
   },
   {
@@ -339,9 +339,9 @@
     "slug": "chat-dnp",
     "status": "down",
     "uptime": "99.19%",
-    "uptimeDay": "98.07%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "97.53%",
+    "uptimeWeek": "99.65%",
+    "uptimeMonth": "99.82%",
     "uptimeYear": "99.19%",
     "time": 124,
     "timeDay": 224,
@@ -374,7 +374,7 @@
       "2026-05-21": 89,
       "2026-10-30": 9,
       "2026-11-06": 32,
-      "2026-11-28": 28
+      "2026-11-28": 36
     }
   },
   {
@@ -407,7 +407,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "87.42%",
+    "uptimeYear": "87.41%",
     "time": 447,
     "timeDay": 47,
     "timeWeek": 141,
@@ -418,7 +418,7 @@
       "2026-01-17": 225,
       "2026-01-28": 39,
       "2026-09-01": 361,
-      "2026-11-28": 1160,
+      "2026-11-28": 1168,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -498,9 +498,9 @@
     "slug": "smrc-s-red-cap",
     "status": "down",
     "uptime": "98.96%",
-    "uptimeDay": "98.09%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "99.83%",
+    "uptimeDay": "97.55%",
+    "uptimeWeek": "99.65%",
+    "uptimeMonth": "99.81%",
     "uptimeYear": "98.96%",
     "time": 132,
     "timeDay": 239,
@@ -536,7 +536,7 @@
       "2026-05-21": 89,
       "2026-10-30": 9,
       "2026-11-06": 40,
-      "2026-11-28": 28
+      "2026-11-28": 35
     }
   }
 ]
