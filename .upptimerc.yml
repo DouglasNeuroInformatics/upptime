@@ -30,8 +30,8 @@ sites:
 
   - name: Neurobagel (Alliance FRQS)
     url: https://neurobagel-alliancefrqs.douglasneuroinformatics.ca
-  - name: DNP's LimeSurvey
-    url: https://survey.douglasneuroinformatics.ca/
+  # - name: DNP's LimeSurvey
+  #   url: https://survey.douglasneuroinformatics.ca/
   - name: MCMP's Omero Server
     url: https://omero.mcmpdouglas.ca/
   - name: SMRC's  REDCap
