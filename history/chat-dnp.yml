@@ -1,7 +1,7 @@
 url: $CHATDNP
-status: down
-code: 503
-responseTime: 229
-lastUpdated: 2026-12-04T02:20:20.191Z
+status: up
+code: 200
+responseTime: 189
+lastUpdated: 2026-12-04T03:15:44.559Z
 startTime: 2026-02-26T05:47:29.590Z
 generator: Upptime <https://github.com/upptime/upptime>
