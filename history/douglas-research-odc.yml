@@ -1,7 +1,7 @@
 url: $DOUGLAS_RESEARCH_ODC
-status: up
-code: 200
-responseTime: 388
-lastUpdated: 2026-12-03T23:12:51.476Z
+status: down
+code: 503
+responseTime: 212
+lastUpdated: 2026-12-04T02:19:47.774Z
 startTime: 2026-02-26T06:13:59.542Z
 generator: Upptime <https://github.com/upptime/upptime>
