@@ -77,12 +77,12 @@
     "slug": "open-data-capture-demo-back-end",
     "status": "up",
     "uptime": "96.93%",
-    "uptimeDay": "99.20%",
+    "uptimeDay": "99.39%",
     "uptimeWeek": "99.21%",
     "uptimeMonth": "99.76%",
     "uptimeYear": "96.93%",
     "time": 537,
-    "timeDay": 538,
+    "timeDay": 584,
     "timeWeek": 428,
     "timeMonth": 423,
     "timeYear": 537,
@@ -412,10 +412,10 @@
     "url": "https://omero.mcmpdouglas.ca/",
     "icon": "https://icons.duckduckgo.com/ip3/omero.mcmpdouglas.ca.ico",
     "slug": "mcmp-s-omero-server",
-    "status": "up",
+    "status": "down",
     "uptime": "99.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.68%",
     "time": 529,
@@ -429,7 +429,8 @@
       "2026-01-19": 43,
       "2026-01-28": 38,
       "2026-08-30": 73,
-      "2026-09-01": 783
+      "2026-09-01": 783,
+      "2026-12-04": 1
     }
   },
   {
