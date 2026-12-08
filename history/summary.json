@@ -31,17 +31,17 @@
     "url": "https://demo.opendatacapture.org/auth/login",
     "icon": "https://icons.duckduckgo.com/ip3/demo.opendatacapture.org.ico",
     "slug": "open-data-capture-demo-front-end",
-    "status": "up",
-    "uptime": "97.07%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "97.08%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "99.82%",
     "uptimeMonth": "99.89%",
-    "uptimeYear": "97.07%",
-    "time": 445,
-    "timeDay": 261,
-    "timeWeek": 287,
-    "timeMonth": 285,
-    "timeYear": 445,
+    "uptimeYear": "97.08%",
+    "time": 444,
+    "timeDay": 252,
+    "timeWeek": 283,
+    "timeMonth": 284,
+    "timeYear": 444,
     "dailyMinutesDown": {
       "2026-03-25": 17,
       "2026-06-26": 294,
@@ -67,7 +67,8 @@
       "2026-11-08": 8,
       "2026-11-12": 8,
       "2026-11-30": 12,
-      "2026-12-02": 18
+      "2026-12-02": 18,
+      "2026-12-08": 0
     }
   },
   {
@@ -75,17 +76,17 @@
     "url": "https://demo.opendatacapture.org/api",
     "icon": "https://icons.duckduckgo.com/ip3/demo.opendatacapture.org.ico",
     "slug": "open-data-capture-demo-back-end",
-    "status": "up",
+    "status": "down",
     "uptime": "96.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.41%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "99.42%",
     "uptimeMonth": "99.76%",
     "uptimeYear": "96.97%",
-    "time": 535,
-    "timeDay": 484,
-    "timeWeek": 438,
-    "timeMonth": 417,
-    "timeYear": 535,
+    "time": 534,
+    "timeDay": 377,
+    "timeWeek": 429,
+    "timeMonth": 418,
+    "timeYear": 534,
     "dailyMinutesDown": {
       "2026-05-01": 43,
       "2026-06-26": 294,
@@ -119,7 +120,8 @@
       "2026-12-01": 16,
       "2026-12-02": 18,
       "2026-12-03": 17,
-      "2026-12-04": 9
+      "2026-12-04": 9,
+      "2026-12-08": 0
     }
   },
   {
