@@ -1,7 +1,7 @@
 url: $SSH_GATEWAY_HOST
 status: up
 code: 200
-responseTime: 214
-lastUpdated: 2026-12-07T23:09:26.881Z
+responseTime: 200
+lastUpdated: 2026-12-08T23:09:16.021Z
 startTime: 2024-11-01T14:00:03.997Z
 generator: Upptime <https://github.com/upptime/upptime>
