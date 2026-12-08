@@ -1,7 +1,7 @@
 url: https://demo.opendatacapture.org/api
-status: down
-code: 502
-responseTime: 269
-lastUpdated: 2026-12-08T08:23:56.235Z
+status: up
+code: 200
+responseTime: 527
+lastUpdated: 2026-12-08T08:32:49.868Z
 startTime: 2026-02-26T06:13:56.891Z
 generator: Upptime <https://github.com/upptime/upptime>
