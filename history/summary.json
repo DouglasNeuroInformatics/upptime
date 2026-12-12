@@ -34,12 +34,12 @@
     "uptime": "97.11%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.61%",
-    "uptimeMonth": "99.82%",
+    "uptimeMonth": "99.84%",
     "uptimeYear": "97.11%",
     "time": 440,
     "timeDay": 244,
     "timeWeek": 254,
-    "timeMonth": 279,
+    "timeMonth": 274,
     "timeYear": 440,
     "dailyMinutesDown": {
       "2026-03-25": 17,
@@ -77,15 +77,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/demo.opendatacapture.org.ico",
     "slug": "open-data-capture-demo-back-end",
     "status": "up",
-    "uptime": "97.00%",
+    "uptime": "97.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.53%",
-    "uptimeMonth": "99.67%",
-    "uptimeYear": "97.00%",
+    "uptimeMonth": "99.69%",
+    "uptimeYear": "97.01%",
     "time": 531,
     "timeDay": 410,
     "timeWeek": 388,
-    "timeMonth": 415,
+    "timeMonth": 409,
     "timeYear": 531,
     "dailyMinutesDown": {
       "2026-05-01": 43,
@@ -262,16 +262,16 @@
     "url": "$DOUGLAS_RESEARCH_ODC",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "douglas-research-odc",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.75%",
     "uptimeYear": "99.23%",
     "time": 223,
-    "timeDay": 310,
-    "timeWeek": 253,
-    "timeMonth": 236,
+    "timeDay": 224,
+    "timeWeek": 239,
+    "timeMonth": 233,
     "timeYear": 223,
     "dailyMinutesDown": {
       "2026-02-26": 30,
@@ -298,7 +298,8 @@
       "2026-10-30": 10,
       "2026-11-06": 32,
       "2026-11-28": 44,
-      "2026-12-04": 66
+      "2026-12-04": 66,
+      "2026-12-12": 1
     }
   },
   {
@@ -306,16 +307,16 @@
     "url": "$DOUGLAS_CLINICAL_ODC",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "douglas-clinical-odc",
-    "status": "up",
+    "status": "down",
     "uptime": "99.22%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.75%",
     "uptimeYear": "99.22%",
     "time": 139,
-    "timeDay": 134,
-    "timeWeek": 358,
-    "timeMonth": 222,
+    "timeDay": 225,
+    "timeWeek": 353,
+    "timeMonth": 224,
     "timeYear": 139,
     "dailyMinutesDown": {
       "2026-02-26": 61,
@@ -345,7 +346,8 @@
       "2026-10-30": 9,
       "2026-11-06": 25,
       "2026-11-28": 44,
-      "2026-12-04": 66
+      "2026-12-04": 66,
+      "2026-12-12": 1
     }
   },
   {
@@ -353,16 +355,16 @@
     "url": "$CHATDNP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "chat-dnp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.21%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.75%",
     "uptimeYear": "99.21%",
     "time": 128,
-    "timeDay": 110,
-    "timeWeek": 200,
-    "timeMonth": 183,
+    "timeDay": 127,
+    "timeWeek": 193,
+    "timeMonth": 182,
     "timeYear": 128,
     "dailyMinutesDown": {
       "2026-02-26": 89,
@@ -391,7 +393,8 @@
       "2026-10-30": 9,
       "2026-11-06": 32,
       "2026-11-28": 43,
-      "2026-12-04": 64
+      "2026-12-04": 64,
+      "2026-12-12": 1
     }
   },
   {
@@ -445,16 +448,16 @@
     "url": "$SMRC_REDCAP",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smrc-s-red-cap",
-    "status": "up",
+    "status": "down",
     "uptime": "98.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.75%",
     "uptimeYear": "98.99%",
     "time": 134,
-    "timeDay": 94,
-    "timeWeek": 200,
-    "timeMonth": 175,
+    "timeDay": 97,
+    "timeWeek": 187,
+    "timeMonth": 173,
     "timeYear": 134,
     "dailyMinutesDown": {
       "2026-02-25": 615,
@@ -486,7 +489,8 @@
       "2026-10-30": 9,
       "2026-11-06": 40,
       "2026-11-28": 43,
-      "2026-12-04": 64
+      "2026-12-04": 64,
+      "2026-12-12": 1
     }
   }
 ]
