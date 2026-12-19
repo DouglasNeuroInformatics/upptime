@@ -77,15 +77,15 @@
     "url": "https://demo.opendatacapture.org/api",
     "icon": "https://icons.duckduckgo.com/ip3/demo.opendatacapture.org.ico",
     "slug": "open-data-capture-demo-back-end",
-    "status": "down",
+    "status": "up",
     "uptime": "97.07%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.86%",
-    "uptimeMonth": "99.68%",
+    "uptimeDay": "99.48%",
+    "uptimeWeek": "99.79%",
+    "uptimeMonth": "99.66%",
     "uptimeYear": "97.07%",
     "time": 527,
-    "timeDay": 394,
-    "timeWeek": 395,
+    "timeDay": 400,
+    "timeWeek": 396,
     "timeMonth": 411,
     "timeYear": 527,
     "dailyMinutesDown": {
@@ -125,7 +125,7 @@
       "2026-12-08": 32,
       "2026-12-10": 16,
       "2026-12-15": 14,
-      "2026-12-19": 0
+      "2026-12-19": 8
     }
   },
   {
